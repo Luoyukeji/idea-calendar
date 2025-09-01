@@ -1,0 +1,41 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Althen\\.ohos\\config\\auto_debug_idea_calendar_cn.biandangroup.idea_calendar_350086000111093226.cer",
+          "storePassword": "0000001B0C732BA524958D653C31B48B5F7F062FF2BD00AC4656E9CCF5FFC2937C56ABB9CBC4556F0C6004",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B0DF937D1FF6B39A6AAA717A0C3FA9448664CC4AD468A72A7F3C709AA5A32ED3CF5B63F04EEF36C",
+          "profile": "C:\\Users\\Althen\\.ohos\\config\\auto_debug_idea_calendar_cn.biandangroup.idea_calendar_350086000111093226.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Althen\\.ohos\\config\\auto_debug_idea_calendar_cn.biandangroup.idea_calendar_350086000111093226.p12"
+        }
+      }
+    ],
+    "compileSdkVersion": 9,
+    "compatibleSdkVersion": 9,
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
